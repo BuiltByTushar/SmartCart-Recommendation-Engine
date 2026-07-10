@@ -1,0 +1,501 @@
+product_id,name,category,brand,price,rating
+1,Hair Oil 1,Beauty,Lakme,67098,3.2
+2,Cricket Bat 2,Sports,Nike,79301,3.8
+3,T Shirt 3,Fashion,Adidas,91294,4.9
+4,Smartphone 4,Electronics,HP,73939,4.3
+5,Cricket Bat 5,Sports,Adidas,42131,3.5
+6,Mechanical Keyboard 6,Electronics,Sony,75342,4.4
+7,Body Lotion 7,Beauty,Loreal,14891,5.0
+8,Sunscreen 8,Beauty,Loreal,27345,4.8
+9,Algorithms Handbook 9,Books,Harper,32321,3.7
+10,Gaming Monitor 10,Electronics,Samsung,37725,4.4
+11,Coffee Maker 11,Home,Havells,41792,3.3
+12,Mattress 12,Home,Philips,76625,4.2
+13,Coffee Maker 13,Home,Prestige,5097,3.9
+14,Coffee Maker 14,Home,Ikea,37340,4.3
+15,Jacket 15,Fashion,Nike,2138,4.2
+16,Noise Cancelling Headphones 16,Electronics,Apple,93981,4.0
+17,Dumbbell Set 17,Sports,Adidas,2012,3.3
+18,Tablet 18,Electronics,Samsung,53286,4.8
+19,Machine Learning Basics 19,Books,Penguin,63110,3.5
+20,Serum 20,Beauty,Maybelline,40769,3.9
+21,Face Wash 21,Beauty,Maybelline,59315,3.6
+22,Cricket Bat 22,Sports,Nike,32428,4.4
+23,Smartphone 23,Electronics,Samsung,68809,4.8
+24,Cargo Pants 24,Fashion,Puma,5388,4.7
+25,Smartphone 25,Electronics,Lenovo,40949,4.7
+26,Basketball 26,Sports,Yonex,51481,3.2
+27,Deep Learning Fundamentals 27,Books,OReilly,14865,4.5
+28,Air Fryer 28,Home,Havells,32613,4.0
+29,Formal Shirt 29,Fashion,Puma,6581,3.9
+30,Sunglasses 30,Fashion,Puma,3238,3.1
+31,Shampoo 31,Beauty,Nivea,13341,3.8
+32,Data Structures Guide 32,Books,Pearson,64426,5.0
+33,Hoodie 33,Fashion,Adidas,72388,4.0
+34,Cricket Bat 34,Sports,Yonex,74795,4.7
+35,Study Table 35,Home,Prestige,47903,3.8
+36,Yoga Mat 36,Sports,Yonex,80811,3.6
+37,Computer Networks 37,Books,Pearson,59492,4.7
+38,Football 38,Sports,Adidas,84300,3.7
+39,Backpack 39,Fashion,Adidas,98173,3.7
+40,Jeans 40,Fashion,Zara,33215,4.6
+41,Competitive Programming Guide 41,Books,Penguin,35422,3.5
+42,Basketball 42,Sports,Adidas,16673,4.8
+43,Competitive Programming Guide 43,Books,Pearson,86678,3.4
+44,LED Lamp 44,Home,Ikea,3413,3.0
+45,Mechanical Keyboard 45,Electronics,Lenovo,29851,3.3
+46,Mechanical Keyboard 46,Electronics,Apple,45003,3.1
+47,Football 47,Sports,Nike,34645,3.4
+48,Gaming Laptop 48,Electronics,HP,94708,4.2
+49,Serum 49,Beauty,Nivea,88853,3.1
+50,Hoodie 50,Fashion,Nike,5878,4.1
+51,Jeans 51,Fashion,Zara,57587,4.4
+52,Machine Learning Basics 52,Books,Pearson,10944,3.2
+53,Sunglasses 53,Fashion,Puma,16995,4.4
+54,Lipstick 54,Beauty,Loreal,44604,3.4
+55,Conditioner 55,Beauty,Loreal,93962,3.6
+56,Conditioner 56,Beauty,Loreal,61638,3.7
+57,LED Lamp 57,Home,Prestige,3389,4.2
+58,Skipping Rope 58,Sports,Yonex,88819,4.9
+59,Perfume 59,Beauty,Loreal,71943,4.2
+60,Formal Shirt 60,Fashion,Zara,21365,3.2
+61,Tennis Racket 61,Sports,Cosco,69175,3.2
+62,Study Table 62,Home,Prestige,59387,4.5
+63,Study Table 63,Home,Philips,91612,3.9
+64,Jacket 64,Fashion,Nike,79110,4.5
+65,Yoga Mat 65,Sports,Yonex,7525,3.2
+66,Air Fryer 66,Home,Prestige,42597,4.6
+67,Mechanical Keyboard 67,Electronics,Samsung,16726,4.4
+68,Vacuum Cleaner 68,Home,Havells,79818,4.5
+69,Football 69,Sports,Yonex,94561,4.1
+70,Lipstick 70,Beauty,Nivea,51188,5.0
+71,Competitive Programming Guide 71,Books,Pearson,88354,4.4
+72,Cargo Pants 72,Fashion,Levis,17226,3.6
+73,Backpack 73,Fashion,Nike,33775,3.0
+74,Jacket 74,Fashion,Levis,11373,4.7
+75,Gaming Monitor 75,Electronics,Samsung,59112,4.9
+76,Bluetooth Speaker 76,Electronics,Lenovo,50493,3.7
+77,Data Structures Guide 77,Books,Penguin,78672,3.6
+78,Running Shoes 78,Sports,Adidas,63179,4.3
+79,Body Lotion 79,Beauty,Nivea,37108,3.3
+80,Basketball 80,Sports,Cosco,57514,3.3
+81,Water Purifier 81,Home,Havells,27223,4.5
+82,LED Lamp 82,Home,Havells,31365,3.7
+83,Shampoo 83,Beauty,Maybelline,54790,3.2
+84,Badminton Racket 84,Sports,Cosco,51137,4.4
+85,Sneakers 85,Fashion,Levis,62336,4.8
+86,Moisturizer 86,Beauty,Nivea,3520,4.3
+87,Football 87,Sports,Nike,18092,4.1
+88,Smartphone 88,Electronics,Dell,69125,3.6
+89,Air Fryer 89,Home,Philips,54264,3.1
+90,Sneakers 90,Fashion,Levis,2732,4.3
+91,Smartphone 91,Electronics,Dell,11437,3.7
+92,Deep Learning Fundamentals 92,Books,OReilly,2994,3.6
+93,Hair Oil 93,Beauty,Nivea,80447,4.7
+94,Operating Systems 94,Books,Harper,76157,4.3
+95,Running Shoes 95,Sports,Yonex,30867,3.2
+96,Smartphone 96,Electronics,Sony,11915,4.8
+97,Badminton Racket 97,Sports,Yonex,27554,4.4
+98,Cargo Pants 98,Fashion,Zara,48798,4.3
+99,Cargo Pants 99,Fashion,Adidas,39305,3.7
+100,System Design Interview 100,Books,Harper,84450,5.0
+101,Tablet 101,Electronics,Sony,65356,3.2
+102,Formal Shirt 102,Fashion,Zara,39471,3.7
+103,Watch 103,Fashion,Adidas,19113,4.6
+104,LED Lamp 104,Home,Prestige,74757,3.1
+105,Operating Systems 105,Books,Harper,27868,4.7
+106,Running Shoes 106,Sports,Nike,21744,3.7
+107,Moisturizer 107,Beauty,Loreal,2514,4.7
+108,Dining Table 108,Home,Philips,5187,5.0
+109,Lipstick 109,Beauty,Maybelline,97143,3.1
+110,Competitive Programming Guide 110,Books,Pearson,18880,4.7
+111,Running Shoes 111,Sports,Adidas,93931,4.3
+112,Jacket 112,Fashion,Puma,73420,4.4
+113,Hair Oil 113,Beauty,Lakme,42052,3.2
+114,Noise Cancelling Headphones 114,Electronics,Samsung,77030,4.0
+115,Watch 115,Fashion,Levis,72364,3.5
+116,Water Purifier 116,Home,Havells,1022,4.8
+117,Coffee Maker 117,Home,Havells,56965,3.8
+118,LED Lamp 118,Home,Havells,68127,4.1
+119,LED Lamp 119,Home,Ikea,8599,3.8
+120,Smart Watch 120,Electronics,Dell,28931,4.3
+121,Dumbbell Set 121,Sports,Nike,9959,4.2
+122,Coffee Maker 122,Home,Prestige,55348,4.1
+123,Algorithms Handbook 123,Books,Harper,46939,3.6
+124,Competitive Programming Guide 124,Books,OReilly,98561,4.6
+125,Football 125,Sports,Cosco,86357,3.9
+126,Sunglasses 126,Fashion,Levis,15313,4.9
+127,Shampoo 127,Beauty,Nivea,5297,4.9
+128,Formal Shirt 128,Fashion,Puma,82812,3.2
+129,Dumbbell Set 129,Sports,Adidas,90556,4.0
+130,Basketball 130,Sports,Cosco,20207,3.4
+131,Perfume 131,Beauty,Nivea,64688,3.4
+132,Jeans 132,Fashion,Nike,25234,3.5
+133,LED Lamp 133,Home,Prestige,4136,4.1
+134,Jeans 134,Fashion,Nike,34284,4.5
+135,Backpack 135,Fashion,Adidas,80204,4.0
+136,Yoga Mat 136,Sports,Yonex,10208,3.4
+137,Operating Systems 137,Books,Pearson,59321,4.1
+138,Shampoo 138,Beauty,Lakme,18479,4.5
+139,Bluetooth Speaker 139,Electronics,Apple,21861,5.0
+140,Moisturizer 140,Beauty,Nivea,91612,4.4
+141,Smart Watch 141,Electronics,Lenovo,49300,3.4
+142,Water Purifier 142,Home,Prestige,8656,4.5
+143,Watch 143,Fashion,Adidas,21922,4.1
+144,Jeans 144,Fashion,Puma,80459,3.7
+145,Jacket 145,Fashion,Adidas,46711,4.7
+146,Machine Learning Basics 146,Books,Pearson,15966,3.2
+147,Yoga Mat 147,Sports,Cosco,58815,5.0
+148,Smartphone 148,Electronics,Apple,65873,4.1
+149,Wireless Mouse 149,Electronics,Sony,43429,4.0
+150,Dining Table 150,Home,Philips,16789,4.4
+151,T Shirt 151,Fashion,Puma,758,4.2
+152,Competitive Programming Guide 152,Books,Pearson,8601,3.1
+153,Yoga Mat 153,Sports,Adidas,93899,4.4
+154,Cricket Bat 154,Sports,Nike,20959,3.7
+155,Deep Learning Fundamentals 155,Books,Harper,70642,4.6
+156,Gym Gloves 156,Sports,Nike,93325,3.8
+157,Data Structures Guide 157,Books,Penguin,43554,3.3
+158,Badminton Racket 158,Sports,Cosco,26359,4.7
+159,Wireless Mouse 159,Electronics,Dell,17379,4.3
+160,Competitive Programming Guide 160,Books,Harper,34746,3.8
+161,Lipstick 161,Beauty,Loreal,36088,3.8
+162,Moisturizer 162,Beauty,Nivea,77401,4.1
+163,Dumbbell Set 163,Sports,Nike,97328,4.7
+164,Wireless Mouse 164,Electronics,Sony,97040,3.4
+165,Wireless Mouse 165,Electronics,Lenovo,25712,3.5
+166,Operating Systems 166,Books,Pearson,57861,3.2
+167,Bluetooth Speaker 167,Electronics,Apple,18559,4.4
+168,Face Wash 168,Beauty,Loreal,17051,4.7
+169,Jacket 169,Fashion,Adidas,80940,4.2
+170,Database Systems 170,Books,Penguin,66409,5.0
+171,Algorithms Handbook 171,Books,Penguin,20229,4.0
+172,Machine Learning Basics 172,Books,OReilly,39694,4.9
+173,Body Lotion 173,Beauty,Nivea,7802,3.4
+174,Database Systems 174,Books,Penguin,64000,3.5
+175,T Shirt 175,Fashion,Zara,1964,3.7
+176,T Shirt 176,Fashion,Zara,90852,4.8
+177,Serum 177,Beauty,Nivea,53565,4.1
+178,Formal Shirt 178,Fashion,Adidas,92025,3.4
+179,Yoga Mat 179,Sports,Adidas,27715,3.7
+180,Smart Watch 180,Electronics,Apple,11721,4.0
+181,Badminton Racket 181,Sports,Cosco,93641,4.9
+182,Vacuum Cleaner 182,Home,Havells,65329,3.8
+183,Mechanical Keyboard 183,Electronics,Dell,13502,3.5
+184,Running Shoes 184,Sports,Nike,35798,4.6
+185,Basketball 185,Sports,Nike,44461,5.0
+186,Formal Shirt 186,Fashion,Zara,46174,4.6
+187,Hoodie 187,Fashion,Levis,13144,3.2
+188,Jeans 188,Fashion,Adidas,65802,4.4
+189,T Shirt 189,Fashion,Adidas,90570,3.3
+190,Basketball 190,Sports,Nike,91383,3.7
+191,Smartphone 191,Electronics,Dell,18691,3.9
+192,Running Shoes 192,Sports,Cosco,64624,4.7
+193,Tennis Racket 193,Sports,Yonex,16837,3.1
+194,Smartphone 194,Electronics,HP,71203,4.2
+195,T Shirt 195,Fashion,Adidas,72752,4.9
+196,Hoodie 196,Fashion,Nike,1457,4.4
+197,Backpack 197,Fashion,Nike,43433,3.4
+198,Gaming Monitor 198,Electronics,Sony,36756,3.9
+199,Sunglasses 199,Fashion,Levis,59907,3.8
+200,Hoodie 200,Fashion,Zara,55216,4.5
+201,Formal Shirt 201,Fashion,Puma,5221,4.0
+202,System Design Interview 202,Books,Penguin,34578,3.9
+203,Office Chair 203,Home,Philips,39245,4.6
+204,Dumbbell Set 204,Sports,Nike,70016,4.7
+205,Bluetooth Speaker 205,Electronics,Lenovo,1426,3.4
+206,Hoodie 206,Fashion,Zara,11903,4.6
+207,Tennis Racket 207,Sports,Nike,74683,4.8
+208,External SSD 208,Electronics,Apple,59157,3.5
+209,Machine Learning Basics 209,Books,OReilly,55964,4.6
+210,Jacket 210,Fashion,Puma,56064,3.5
+211,Jacket 211,Fashion,Puma,11073,4.4
+212,Skipping Rope 212,Sports,Adidas,35323,4.9
+213,Serum 213,Beauty,Lakme,27632,4.1
+214,Air Fryer 214,Home,Ikea,15450,4.1
+215,Backpack 215,Fashion,Levis,73506,4.0
+216,Shampoo 216,Beauty,Nivea,41160,4.0
+217,Algorithms Handbook 217,Books,Pearson,40922,4.8
+218,Deep Learning Fundamentals 218,Books,Pearson,26774,4.1
+219,Jeans 219,Fashion,Zara,53948,3.7
+220,Sneakers 220,Fashion,Puma,51554,4.2
+221,LED Lamp 221,Home,Havells,32424,4.1
+222,Conditioner 222,Beauty,Lakme,50470,4.6
+223,System Design Interview 223,Books,Harper,12531,3.9
+224,Hoodie 224,Fashion,Levis,12536,3.8
+225,Moisturizer 225,Beauty,Lakme,93496,4.6
+226,Operating Systems 226,Books,OReilly,71221,3.1
+227,Gaming Monitor 227,Electronics,Sony,68309,3.6
+228,Noise Cancelling Headphones 228,Electronics,HP,46664,4.5
+229,Badminton Racket 229,Sports,Cosco,8426,4.8
+230,Perfume 230,Beauty,Nivea,66190,3.5
+231,Operating Systems 231,Books,Harper,19770,4.7
+232,Machine Learning Basics 232,Books,Harper,52746,3.7
+233,Badminton Racket 233,Sports,Adidas,10899,4.6
+234,Coffee Maker 234,Home,Havells,26513,4.1
+235,Coffee Maker 235,Home,Philips,42924,3.3
+236,Shampoo 236,Beauty,Lakme,9561,3.4
+237,Running Shoes 237,Sports,Cosco,7573,3.5
+238,Conditioner 238,Beauty,Loreal,25324,4.8
+239,Algorithms Handbook 239,Books,Harper,20827,3.2
+240,Skipping Rope 240,Sports,Yonex,54067,3.9
+241,Competitive Programming Guide 241,Books,Pearson,3690,4.9
+242,Bluetooth Speaker 242,Electronics,Lenovo,16551,4.6
+243,Smartphone 243,Electronics,Dell,59396,4.3
+244,Competitive Programming Guide 244,Books,Pearson,37288,3.3
+245,System Design Interview 245,Books,OReilly,36089,4.2
+246,Bluetooth Speaker 246,Electronics,Apple,33622,4.1
+247,Sunglasses 247,Fashion,Adidas,43004,4.1
+248,Vacuum Cleaner 248,Home,Ikea,75979,4.8
+249,Skipping Rope 249,Sports,Yonex,45570,4.0
+250,Shampoo 250,Beauty,Nivea,63088,3.3
+251,Skipping Rope 251,Sports,Cosco,2951,3.5
+252,Air Fryer 252,Home,Havells,36728,4.2
+253,Noise Cancelling Headphones 253,Electronics,HP,71568,3.3
+254,Competitive Programming Guide 254,Books,OReilly,4511,3.1
+255,Operating Systems 255,Books,OReilly,90746,4.7
+256,Sneakers 256,Fashion,Zara,59015,3.2
+257,Bluetooth Speaker 257,Electronics,Dell,88248,3.0
+258,Deep Learning Fundamentals 258,Books,Harper,49112,4.0
+259,Formal Shirt 259,Fashion,Nike,90850,3.5
+260,Running Shoes 260,Sports,Adidas,34953,3.9
+261,Smartphone 261,Electronics,Samsung,54588,5.0
+262,Face Wash 262,Beauty,Loreal,92860,4.8
+263,Skipping Rope 263,Sports,Yonex,86346,3.2
+264,Jacket 264,Fashion,Puma,7011,4.9
+265,Data Structures Guide 265,Books,Penguin,46144,4.0
+266,Air Fryer 266,Home,Havells,37705,3.2
+267,Shampoo 267,Beauty,Loreal,18257,3.1
+268,Gaming Monitor 268,Electronics,HP,32419,3.6
+269,Backpack 269,Fashion,Levis,77257,3.6
+270,Database Systems 270,Books,Pearson,12439,4.6
+271,Database Systems 271,Books,Pearson,42861,3.1
+272,Tennis Racket 272,Sports,Nike,68406,4.5
+273,Deep Learning Fundamentals 273,Books,Harper,42012,4.3
+274,External SSD 274,Electronics,Samsung,75794,3.9
+275,Wireless Mouse 275,Electronics,HP,25744,3.3
+276,System Design Interview 276,Books,OReilly,36748,4.9
+277,Moisturizer 277,Beauty,Lakme,58458,3.2
+278,External SSD 278,Electronics,Apple,87481,3.9
+279,Body Lotion 279,Beauty,Maybelline,70011,4.3
+280,Bluetooth Speaker 280,Electronics,Dell,40802,3.5
+281,Microwave Oven 281,Home,Havells,28451,4.0
+282,Smart Watch 282,Electronics,HP,60172,3.5
+283,Gaming Laptop 283,Electronics,Dell,58271,3.0
+284,Air Fryer 284,Home,Ikea,73690,4.9
+285,Dumbbell Set 285,Sports,Cosco,87196,3.8
+286,Python Programming 286,Books,Harper,49543,4.5
+287,Dumbbell Set 287,Sports,Adidas,61680,3.4
+288,Formal Shirt 288,Fashion,Levis,64642,3.9
+289,Backpack 289,Fashion,Zara,67383,5.0
+290,Running Shoes 290,Sports,Cosco,83672,4.9
+291,Smartphone 291,Electronics,Sony,5516,4.4
+292,Gym Gloves 292,Sports,Yonex,74555,4.5
+293,Gaming Laptop 293,Electronics,Samsung,14694,3.4
+294,Study Table 294,Home,Philips,98284,4.0
+295,Noise Cancelling Headphones 295,Electronics,Apple,64118,4.0
+296,Deep Learning Fundamentals 296,Books,Harper,99386,4.2
+297,Study Table 297,Home,Havells,32809,3.9
+298,Face Wash 298,Beauty,Lakme,43300,4.7
+299,Algorithms Handbook 299,Books,Penguin,76050,3.7
+300,Database Systems 300,Books,Harper,75153,3.8
+301,Formal Shirt 301,Fashion,Levis,84692,4.4
+302,Lipstick 302,Beauty,Nivea,65966,4.7
+303,Gym Gloves 303,Sports,Nike,84668,4.3
+304,Mechanical Keyboard 304,Electronics,Samsung,84524,4.7
+305,Basketball 305,Sports,Adidas,19084,3.2
+306,Hoodie 306,Fashion,Adidas,51956,3.4
+307,Hair Oil 307,Beauty,Nivea,83346,3.7
+308,Vacuum Cleaner 308,Home,Prestige,60393,3.6
+309,Gaming Monitor 309,Electronics,Lenovo,66048,4.7
+310,Lipstick 310,Beauty,Loreal,77153,3.8
+311,Noise Cancelling Headphones 311,Electronics,Sony,88850,3.0
+312,Dumbbell Set 312,Sports,Nike,50639,3.4
+313,Operating Systems 313,Books,Penguin,68436,4.6
+314,Python Programming 314,Books,Pearson,95280,4.9
+315,LED Lamp 315,Home,Ikea,9278,4.9
+316,Backpack 316,Fashion,Puma,31632,4.7
+317,Study Table 317,Home,Philips,25964,4.7
+318,Wireless Mouse 318,Electronics,HP,27556,4.6
+319,Formal Shirt 319,Fashion,Zara,3854,3.6
+320,Microwave Oven 320,Home,Prestige,80622,3.1
+321,Deep Learning Fundamentals 321,Books,Harper,39415,3.8
+322,Coffee Maker 322,Home,Prestige,5453,3.7
+323,Perfume 323,Beauty,Lakme,60448,3.8
+324,Hoodie 324,Fashion,Adidas,48588,3.7
+325,Cargo Pants 325,Fashion,Puma,90720,4.8
+326,Microwave Oven 326,Home,Ikea,8382,3.1
+327,Tennis Racket 327,Sports,Yonex,85711,4.7
+328,Backpack 328,Fashion,Adidas,16441,3.7
+329,Running Shoes 329,Sports,Yonex,61667,3.6
+330,Smart Watch 330,Electronics,Apple,6501,5.0
+331,Jeans 331,Fashion,Puma,48081,4.7
+332,Competitive Programming Guide 332,Books,Harper,2323,3.5
+333,Football 333,Sports,Cosco,37428,4.7
+334,T Shirt 334,Fashion,Puma,70224,3.1
+335,Database Systems 335,Books,Penguin,75727,4.1
+336,Hair Oil 336,Beauty,Lakme,54944,4.6
+337,Mattress 337,Home,Havells,49220,4.6
+338,Tablet 338,Electronics,Samsung,88815,4.8
+339,Formal Shirt 339,Fashion,Adidas,78054,3.9
+340,Lipstick 340,Beauty,Nivea,42496,4.6
+341,Badminton Racket 341,Sports,Nike,43120,4.4
+342,Watch 342,Fashion,Zara,85835,3.6
+343,Basketball 343,Sports,Cosco,6792,3.5
+344,Operating Systems 344,Books,Harper,6113,3.1
+345,Backpack 345,Fashion,Puma,60662,4.7
+346,Hoodie 346,Fashion,Adidas,74134,4.0
+347,Gaming Monitor 347,Electronics,Samsung,62785,3.2
+348,LED Lamp 348,Home,Prestige,21879,3.1
+349,Dumbbell Set 349,Sports,Nike,33767,3.8
+350,Cargo Pants 350,Fashion,Levis,42541,3.0
+351,Vacuum Cleaner 351,Home,Prestige,43524,4.5
+352,Study Table 352,Home,Havells,95048,4.2
+353,Data Structures Guide 353,Books,OReilly,95445,3.4
+354,Smart Watch 354,Electronics,HP,53990,3.6
+355,Jacket 355,Fashion,Puma,15581,3.1
+356,Water Purifier 356,Home,Havells,83194,4.5
+357,Serum 357,Beauty,Loreal,71633,3.5
+358,Bluetooth Speaker 358,Electronics,Dell,68023,3.7
+359,Sunglasses 359,Fashion,Puma,61350,3.7
+360,Office Chair 360,Home,Prestige,95846,3.7
+361,Shampoo 361,Beauty,Nivea,53533,3.5
+362,Algorithms Handbook 362,Books,Penguin,96552,3.3
+363,Formal Shirt 363,Fashion,Zara,27616,4.1
+364,Algorithms Handbook 364,Books,OReilly,53623,4.0
+365,Mechanical Keyboard 365,Electronics,Dell,36308,4.7
+366,Running Shoes 366,Sports,Cosco,7133,3.6
+367,Badminton Racket 367,Sports,Cosco,49013,3.2
+368,Face Wash 368,Beauty,Lakme,54310,4.3
+369,LED Lamp 369,Home,Ikea,39132,4.3
+370,Badminton Racket 370,Sports,Yonex,17754,3.2
+371,Operating Systems 371,Books,Pearson,46291,3.3
+372,Cargo Pants 372,Fashion,Levis,66222,4.7
+373,Coffee Maker 373,Home,Ikea,3974,3.9
+374,T Shirt 374,Fashion,Nike,76324,3.1
+375,Noise Cancelling Headphones 375,Electronics,Lenovo,72073,4.4
+376,Vacuum Cleaner 376,Home,Ikea,98145,3.5
+377,Backpack 377,Fashion,Puma,10377,4.4
+378,Smart Watch 378,Electronics,Lenovo,92192,4.7
+379,Yoga Mat 379,Sports,Adidas,53122,3.6
+380,Body Lotion 380,Beauty,Maybelline,51607,3.7
+381,Microwave Oven 381,Home,Havells,64036,3.8
+382,Body Lotion 382,Beauty,Lakme,55998,3.1
+383,Basketball 383,Sports,Nike,87221,3.1
+384,Coffee Maker 384,Home,Havells,83568,4.4
+385,Python Programming 385,Books,OReilly,80969,4.7
+386,Yoga Mat 386,Sports,Cosco,85005,4.1
+387,Noise Cancelling Headphones 387,Electronics,Apple,12323,3.7
+388,Smartphone 388,Electronics,Lenovo,18449,4.3
+389,Moisturizer 389,Beauty,Lakme,13893,4.3
+390,Moisturizer 390,Beauty,Nivea,15945,4.8
+391,Algorithms Handbook 391,Books,Pearson,26810,3.8
+392,Data Structures Guide 392,Books,Penguin,9633,3.3
+393,Cargo Pants 393,Fashion,Puma,85324,3.7
+394,Yoga Mat 394,Sports,Cosco,83852,4.9
+395,Computer Networks 395,Books,OReilly,85863,3.3
+396,Competitive Programming Guide 396,Books,Penguin,48615,3.9
+397,Vacuum Cleaner 397,Home,Havells,3628,3.4
+398,Backpack 398,Fashion,Puma,33133,3.4
+399,Body Lotion 399,Beauty,Lakme,21203,4.2
+400,Coffee Maker 400,Home,Prestige,76474,4.4
+401,Competitive Programming Guide 401,Books,Harper,2225,3.2
+402,Gaming Monitor 402,Electronics,Apple,86569,4.2
+403,Jeans 403,Fashion,Nike,82151,4.3
+404,Shampoo 404,Beauty,Nivea,96994,4.8
+405,Conditioner 405,Beauty,Maybelline,96863,3.5
+406,Formal Shirt 406,Fashion,Nike,61670,3.8
+407,Jeans 407,Fashion,Levis,50722,3.1
+408,Yoga Mat 408,Sports,Adidas,82921,4.1
+409,Wireless Mouse 409,Electronics,Lenovo,60945,3.5
+410,Air Fryer 410,Home,Havells,27513,3.3
+411,Running Shoes 411,Sports,Yonex,6073,4.5
+412,Formal Shirt 412,Fashion,Adidas,76083,4.5
+413,Dining Table 413,Home,Ikea,13147,3.0
+414,Serum 414,Beauty,Loreal,76510,3.8
+415,Jacket 415,Fashion,Puma,30125,3.9
+416,Skipping Rope 416,Sports,Cosco,8788,3.5
+417,Sneakers 417,Fashion,Nike,76783,4.7
+418,External SSD 418,Electronics,Samsung,41357,4.7
+419,Perfume 419,Beauty,Loreal,84120,3.8
+420,Body Lotion 420,Beauty,Loreal,88819,4.4
+421,Tablet 421,Electronics,Samsung,58750,3.4
+422,T Shirt 422,Fashion,Nike,54415,4.2
+423,Perfume 423,Beauty,Nivea,75809,3.9
+424,Running Shoes 424,Sports,Nike,48052,3.2
+425,Badminton Racket 425,Sports,Cosco,34132,3.4
+426,Gaming Monitor 426,Electronics,Lenovo,31194,5.0
+427,Computer Networks 427,Books,Harper,52993,3.8
+428,Water Purifier 428,Home,Prestige,30637,3.1
+429,Badminton Racket 429,Sports,Yonex,42248,3.8
+430,Gaming Laptop 430,Electronics,Apple,11894,4.7
+431,Algorithms Handbook 431,Books,Penguin,62131,4.4
+432,Jeans 432,Fashion,Levis,84350,4.3
+433,Cricket Bat 433,Sports,Cosco,38519,4.9
+434,Machine Learning Basics 434,Books,Pearson,82770,4.9
+435,Deep Learning Fundamentals 435,Books,Harper,19468,4.0
+436,Operating Systems 436,Books,OReilly,94174,3.1
+437,Basketball 437,Sports,Nike,74408,4.9
+438,Shampoo 438,Beauty,Loreal,37889,3.2
+439,Bluetooth Speaker 439,Electronics,Lenovo,94655,3.9
+440,T Shirt 440,Fashion,Levis,59170,3.4
+441,Algorithms Handbook 441,Books,OReilly,52002,3.8
+442,External SSD 442,Electronics,Sony,47363,3.1
+443,External SSD 443,Electronics,HP,59998,3.3
+444,Water Purifier 444,Home,Prestige,76602,3.2
+445,T Shirt 445,Fashion,Zara,7748,4.1
+446,T Shirt 446,Fashion,Puma,61597,4.2
+447,Perfume 447,Beauty,Lakme,54714,4.2
+448,Dining Table 448,Home,Havells,50734,3.8
+449,Body Lotion 449,Beauty,Nivea,79575,3.3
+450,Computer Networks 450,Books,OReilly,98671,3.9
+451,Smart Watch 451,Electronics,Apple,80195,3.4
+452,Gaming Monitor 452,Electronics,HP,76203,4.4
+453,Gaming Laptop 453,Electronics,Sony,73066,3.0
+454,Perfume 454,Beauty,Lakme,37773,3.2
+455,Coffee Maker 455,Home,Philips,72995,3.0
+456,Body Lotion 456,Beauty,Nivea,82982,4.2
+457,Computer Networks 457,Books,Penguin,28196,3.1
+458,Badminton Racket 458,Sports,Nike,68139,3.8
+459,Sunscreen 459,Beauty,Maybelline,79112,4.7
+460,Machine Learning Basics 460,Books,Penguin,65200,4.3
+461,Watch 461,Fashion,Levis,2688,4.3
+462,Hair Oil 462,Beauty,Nivea,93744,3.5
+463,Jacket 463,Fashion,Adidas,37018,3.3
+464,Running Shoes 464,Sports,Nike,58562,4.6
+465,Competitive Programming Guide 465,Books,Penguin,14625,4.4
+466,Sunglasses 466,Fashion,Levis,64240,3.0
+467,Gym Gloves 467,Sports,Nike,78240,3.7
+468,T Shirt 468,Fashion,Zara,88227,4.7
+469,Competitive Programming Guide 469,Books,Pearson,30106,3.5
+470,Gaming Monitor 470,Electronics,Lenovo,25961,4.7
+471,Formal Shirt 471,Fashion,Levis,7188,3.8
+472,Computer Networks 472,Books,OReilly,31865,3.6
+473,Yoga Mat 473,Sports,Nike,34031,4.3
+474,Cricket Bat 474,Sports,Yonex,11870,4.4
+475,Study Table 475,Home,Prestige,83006,3.8
+476,Badminton Racket 476,Sports,Nike,8849,4.6
+477,Serum 477,Beauty,Maybelline,78887,3.7
+478,Python Programming 478,Books,Pearson,11923,4.9
+479,Mechanical Keyboard 479,Electronics,Apple,19393,3.9
+480,Mechanical Keyboard 480,Electronics,Samsung,68132,3.8
+481,Coffee Maker 481,Home,Philips,13298,4.1
+482,Operating Systems 482,Books,OReilly,50569,3.6
+483,Water Purifier 483,Home,Prestige,31791,4.1
+484,Skipping Rope 484,Sports,Cosco,6001,4.9
+485,Watch 485,Fashion,Nike,5599,3.4
+486,Air Fryer 486,Home,Philips,47108,4.6
+487,Mattress 487,Home,Prestige,66297,4.3
+488,Competitive Programming Guide 488,Books,OReilly,35431,3.7
+489,Hair Oil 489,Beauty,Loreal,63717,3.0
+490,Water Purifier 490,Home,Prestige,71715,3.6
+491,Water Purifier 491,Home,Prestige,27509,3.6
+492,Noise Cancelling Headphones 492,Electronics,Apple,7771,4.1
+493,Backpack 493,Fashion,Levis,50624,4.2
+494,Sunscreen 494,Beauty,Lakme,21290,3.4
+495,Smart Watch 495,Electronics,HP,59671,3.6
+496,Smartphone 496,Electronics,Lenovo,10690,3.7
+497,Wireless Mouse 497,Electronics,HP,23451,4.2
+498,Formal Shirt 498,Fashion,Nike,98916,4.2
+499,Air Fryer 499,Home,Havells,43011,3.2
+500,Gaming Monitor 500,Electronics,Lenovo,17849,3.3
